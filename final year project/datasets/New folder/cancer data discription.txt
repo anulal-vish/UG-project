@@ -1,0 +1,27 @@
+
+	
+ID- Patient ID
+
+
+TRT- treatment group:  0 = placebo; 1 = aloe juice
+
+
+AGE- patient's age in years
+
+
+WEIGHTIN- patient's weight at the initial stage
+
+
+STAGE- initial cancer stage, coded 1 through 4
+
+	
+TOTALCIN- oral condition at the initial stage
+
+
+TOTALCW2- oral condition at the end of week 2
+
+
+TOTALCW4- oral condition at the end of week 4
+
+
+TOTALCW6- oral condition at the end of week 6
